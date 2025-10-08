@@ -1,0 +1,87 @@
+.heading{
+    width: 100%;
+    height: auto;
+    padding:50px;
+    margin-top: 50px;
+    text-align: center;
+    
+}
+.heading h1{
+    font-family: sans-serif;
+    font-size: 100px;
+    font-weight: 100;
+    color: #193d25;
+}
+
+.contact-section {
+  width: 90%;
+  max-width: 1200px;
+  margin: 80px auto;
+  font-family: "Poppins", sans-serif;
+}
+
+.contact-details {
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+/* Left: Contact info */
+.contact-info {
+  flex: 1;
+  min-width: 300px;
+}
+
+/* Each contact item with box */
+.contact-item {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 30px;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  background-color: #f9f9f9;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.contact-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+}
+
+.contact-item i {
+  font-size: 28px;
+  color: #026600;
+  margin-right: 20px;
+  flex-shrink: 0;
+}
+
+/* Text in the box */
+.contact-text h3 {
+  font-size: 20px;
+  margin: 0 0 5px 0;
+  color: #193d25;
+}
+
+.contact-text p {
+  margin: 0;
+  font-size: 17px;
+  line-height: 1.6;
+  color: #444;
+}
+
+/* Right: Map */
+.location-map {
+  flex: 1;
+  min-width: 300px;
+  height: 400px;
+}
+
+.location-map iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  border-radius: 12px;
+}
+
+
